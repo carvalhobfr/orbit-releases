@@ -6,7 +6,9 @@
 
 Uma central de comando para o seu Mac, pensada para você não precisar abrir seis apps para dar conta de um dia. Escolha um workspace e o Orbit vira aquilo que você está fazendo agora: seus apps e pastas, suas tarefas, seu timer, a saúde do seu Mac.
 
-[**Baixe para macOS**](../../releases/latest) · [**Linux 0.2.0 Preview**](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.2.0)
+[![macOS](https://img.shields.io/github/v/release/carvalhobfr/orbit-releases?label=macOS&logo=apple)](https://github.com/carvalhobfr/orbit-releases/releases/latest) [![Windows · Linux · Steam Deck](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20Steam%20Deck-0.9.0%20pr%C3%A9via-orange)](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.0) [![Downloads](https://img.shields.io/github/downloads/carvalhobfr/orbit-releases/total)](https://github.com/carvalhobfr/orbit-releases/releases)
+
+[**Baixe para macOS**](../../releases/latest) · [**Prévia 0.9.0 para Windows, Linux e Steam Deck**](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.0)
 
 [English](README.md) · **Português (BR)**
 
@@ -14,56 +16,31 @@ Uma central de comando para o seu Mac, pensada para você não precisar abrir se
 
 ## Downloads
 
-| Edição | Estado | Download |
+| Edição | Situação | Download |
 | --- | --- | --- |
-| Orbit para macOS | Estável, macOS 14 ou mais recente | [Última versão para Mac](https://github.com/carvalhobfr/orbit-releases/releases/latest) |
-| Orbit Desktop 0.2.0 para Linux | **Prévia** — menos recursos que o app nativo do Mac | [Downloads Linux e notas da versão](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.2.0) |
-| Orbit Desktop para Windows | **Ainda não disponível** | MSI/NSIS e checagens do pacote extraído passaram; instalação limpa e aceitação da interface real continuam pendentes |
+| Orbit 0.9.0 para macOS | Estável, macOS 14 ou posterior | [Última versão Mac](https://github.com/carvalhobfr/orbit-releases/releases/latest) |
+| Orbit Desktop 0.9.0 para Windows | **Prévia** — Windows 10/11 x64 | [Instalador (.exe)](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-windows-x64-setup.exe) · [MSI](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-windows-x64.msi) |
+| Orbit Desktop 0.9.0 para Linux | **Prévia** — x86_64 | [DEB](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-linux-x86_64.deb) · [RPM](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-linux-x86_64.rpm) · [AppImage](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-linux-x86_64.AppImage) · [Flatpak](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-linux-x86_64.flatpak) |
+| Orbit para Steam Deck 0.9.0 | **Prévia** — Flatpak (Modo Desktop e Game Mode) e plugin Decky Loader | [Flatpak](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-linux-x86_64.flatpak) · [Plugin Decky](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-decky-x86_64.zip) |
 
-## Orbit Desktop 0.2.0 Preview
+Windows, Linux e Steam Deck têm a mesma versão do app Mac, mas são **prévias**: menos recursos que o app nativo do Mac, e ainda não testadas num PC Windows ou Steam Deck reais. Passos de instalação, o que está incluído e o que foi verificado estão nas [notas da prévia 0.9.0](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.0). Confira os downloads com [SHA256SUMS](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/SHA256SUMS). Nada tem assinatura digital, então o SmartScreen do Windows avisa na primeira execução (Mais informações → Executar assim mesmo). Pacotes Linux ARM64 continuam na [0.2.0](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.2.0).
 
-A edição Linux tem sua própria versão. **0.2.0 é uma prévia, sem equivalência de recursos com o app nativo do Mac.** Inclui inglês e português do Brasil. Windows continua em rascunho separado até validar instalação limpa e interação real.
+## Orbit Desktop 0.9.0 Prévia
 
-| Recurso | Estado na prévia | Alcance ou limitação |
+| Recurso | Situação na prévia | Escopo ou limitação |
 | --- | --- | --- |
-| Paleta, calculadora e conversão de moedas | Disponível | Moedas usam taxas de referência do BCE e cache local; a primeira taxa precisa de conexão |
-| Tarefas e notas | Disponível | Criar, editar, concluir, fixar e apagar conforme o item; armazenamento local |
-| Timers, pomodoro e relógios mundiais | Disponível | Notificações do desktop; sem som por timer ou contagem flutuante |
-| Saúde do sistema | Disponível | Só leitura de CPU, memória, armazenamento, bateria, rede e tempo ligado; as leituras dependem do hardware |
-| Snippets | Parcial | Copiar e preencher placeholders; sem expansão enquanto digita em outros apps |
-| Busca de arquivos e pastas | Parcial | Nomes na pasta pessoal, com varredura limitada; os resultados podem ser incompletos; programas e scripts são mostrados na pasta, sem execução |
-| Bandeja, atalho global e abrir no login | Parcial | Dependem da sessão; Wayland precisa do portal de atalhos; a validação manual em GNOME/KDE reais segue pendente |
-| Voz, pesquisa com IA, organização de janelas e widgets | Não disponível | Esses recursos nativos do Mac não fazem parte desta prévia |
-| Workspaces e favoritos | Disponível | Criar/renomear/selecionar/ordenar/duplicar/arquivar; adicionar/editar/remover/ordenar favoritos e abrir explicitamente; trocar não abre nada |
-| Backup e restauração locais | Disponível | Salvar em Downloads, conferir contagens, confirmar substituição e preservar os dados anteriores; arquivos/apps/login/cache ficam fora |
-| Histórico do clipboard, limpeza e dispositivos | Não disponível | Não fazem parte da prévia desktop |
-| Sincronização com o app do Mac | Não disponível | As edições mantêm dados locais separados |
+| Paleta, calculadora, moedas, tarefas, notas e snippets | Disponível | Snippets colam no app da frente com Enter |
+| Timers, pomodoro, relógios e Manter Acordado | Disponível | Contagem flutuante compartilhada e sons; Manter Acordado pode terminar dormindo |
+| Quadro de favoritos e workspaces | Disponível | Widgets; arraste apps, pastas e links; cartões de pasta mostram o conteúdo |
+| Arquivos: renomear em lote, conversor, ferramentas de imagem/PDF/vídeo/áudio | Disponível | Renomear tem Desfazer; mídia usa o FFmpeg do seu sistema |
+| Ask: conversas de IA, voz e leitura em voz alta | Disponível | Suas próprias chaves; leitura da tela usa seu próprio Tesseract |
+| Mapa de armazenamento e limpeza | Disponível | Catálogo de caches; o que sai vai para a Lixeira depois de confirmar |
+| Histórico do clipboard | Parcial | Opcional; no Wayland precisa do data control do compositor (o KDE tem) |
+| Posicionar janelas | Parcial | Pela paleta no X11 e no Windows |
+| Steam Deck | Prévia | Modo Gaming em tela cheia pelo gamepad e painel de Acesso Rápido pelo Decky |
+| Integração com dispositivos, widgets e sincronização com o Mac | Indisponível | Recursos nativos do Mac; as edições têm dados locais separados |
 
-![Prévia Linux: paleta e conversão de moedas](images/desktop-linux-preview.png)
-![Prévia Linux: tarefas](images/desktop-linux-preview-tasks.png)
-![Prévia Linux: backup local com dados de teste](images/desktop-linux-preview-backup.png)
-
-*Capturas Linux no Xvfb com tarefas e backups de teste. Mostram a janela da prévia; a aceitação em sessões reais de desktop segue pendente.*
-
-### Escolha o pacote Linux
-
-Os pacotes são builds Release otimizados para a arquitetura indicada. Confira `uname -m`: use x86_64 em PCs Intel/AMD e arm64 em máquinas aarch64/ARM64.
-
-| Arquitetura | Debian / Ubuntu | Fedora / RPM | AppImage portátil |
-| --- | --- | --- | --- |
-| x86_64 | [DEB](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.2.0/Orbit-Desktop-0.2.0-linux-x86_64.deb) | [RPM](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.2.0/Orbit-Desktop-0.2.0-linux-x86_64.rpm) | Indisponível nesta prévia |
-| arm64 | [DEB](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.2.0/Orbit-Desktop-0.2.0-linux-arm64.deb) | [RPM](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.2.0/Orbit-Desktop-0.2.0-linux-arm64.rpm) | [AppImage](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.2.0/Orbit-Desktop-0.2.0-linux-arm64.AppImage) |
-
-Baixe [SHA256SUMS](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.2.0/SHA256SUMS) junto do pacote e confira com `sha256sum --ignore-missing -c SHA256SUMS`. Estes pacotes não têm assinatura digital.
-
-### Instale a prévia Linux
-
-- Debian / Ubuntu: `sudo apt install ./Orbit-Desktop-0.2.0-linux-x86_64.deb` (troque x86_64 por arm64 para essa CPU).
-- Fedora: `sudo dnf install ./Orbit-Desktop-0.2.0-linux-x86_64.rpm` (troque a arquitetura quando necessário).
-- AppImage ARM64: `chmod +x Orbit-Desktop-0.2.0-linux-arm64.AppImage` e execute o arquivo. Favoritos de aplicativos também precisam do utilitário `gio` no host. Ele precisa das bibliotecas básicas de um desktop e de FUSE; sem FUSE, use `APPIMAGE_EXTRACT_AND_RUN=1 ./Orbit-Desktop-0.2.0-linux-arm64.AppImage`.
-- Abra **Orbit** pelo menu de aplicativos ou rode `orbit-desktop`. O atalho padrão da paleta é **Ctrl+Alt+Espaço**, quando a sessão oferece suporte.
-
-O arquivo de dados é local, em `~/.local/share/orbit-desktop/`; faça uma cópia antes de atualizar. A 0.2 grava dados versão 7; a prévia Linux 0.1 pública não os lê. Ajustes exporta backups JSON locais e mostra prévia antes de confirmar a restauração; dados anteriores são copiados primeiro. IDs e vínculos de workspace são preservados. Caminhos podem precisar de edição em outro SO; não inclui importação do banco nativo Mac nem sincronização. Sem telemetria ou sincronização automática. As notas da versão listam as checagens exatas dos pacotes e as limitações de plataforma restantes. As capturas e descrições de recursos abaixo mostram a **edição nativa do Mac**.
+Dados ficam locais: `%APPDATA%\orbit-desktop\` no Windows, `~/.local/share/orbit-desktop/` no Linux (`~/.var/app/dev.orbit.desktop/` no Flatpak). Sem telemetria, conta ou sincronização automática. As capturas e descrições de recursos abaixo mostram a **edição nativa do Mac**.
 
 <br>
 
@@ -123,14 +100,13 @@ O Orbit não é um utilitário de uma função só. É um hub com muitos cômodo
   <img src="images/health-map-light.png" alt="O mapa do disco: um treemap da pasta pessoal com as maiores pastas em destaque">
 </picture>
 
-## Na próxima versão
+### Novo na 0.9
 
-Já pronto e em verificação antes de sair. Ainda não está no download atual.
-
-- **Dispositivos.** Seu iPhone e iPad pelo cabo ou pela sincronização por Wi-Fi: saúde da bateria (carga, ciclos, capacidade máxima), armazenamento, apps por tamanho com os dados que cada um guarda, os backups do Finder neste Mac, um histórico de bateria e armazenamento por hora, um widget de bateria e um bloco na barra de menu, e notificações opcionais de bateria fraca e carregada. O padrão é só ler: nada é instalado, copiado ou pareado. Remover um app do celular é opcional, pede uma confirmação com o nome do app e recusa os apps da própria Apple.
-- **Acessórios** (opcional): a carga dos seus AirPods, Magic Keyboard, Mouse e Trackpad, e controles de jogo.
-- **Mais Mac Health:** um checkup (pressão de memória, travamentos, saúde do disco e da bateria, e verificações de proteção como FileVault, firewall, Gatekeeper, atualizações e Time Machine, cada uma com uma explicação simples); uma varredura inteligente que diz onde olhar primeiro; tamanho dos apps, último uso, desinstalação e checagem de atualizações (Sparkle, App Store e Homebrew); itens de inicialização e extensões do sistema; duplicados e arquivos grandes antigos; busca no mapa do disco, filtros por categoria, ranking dos maiores arquivos e discos externos.
-- **Barra de menu e relógio:** um bloco "Apps mais ativos", presets de pomodoro (Clássico 25/5, Trabalho profundo 50/10, Sprint 15/3) e um som para cada timer.
+- **Dispositivos.** iPhone e iPad por cabo ou sincronização Wi-Fi: saúde da bateria (carga, ciclos, capacidade máxima), armazenamento, apps por tamanho com os dados de cada um, os backups do Finder neste Mac, histórico de bateria e armazenamento por hora, widget de bateria, bloco na barra de menu e avisos opcionais de carga baixa e completa. Só leitura por padrão: nada é instalado, copiado ou pareado.
+- **Acessórios** (opcional): carga de AirPods, Magic Keyboard, Mouse e Trackpad, e controles de jogo.
+- **Saúde do Mac, além:** checkup com explicações simples, varredura inteligente que diz onde olhar primeiro, tamanho e último uso dos apps, desinstalar e checar atualizações, itens de inicialização, duplicados e arquivos grandes antigos, e busca, filtros e discos externos no mapa.
+- **Arquivos:** conversor com ações, ferramentas de PDF, vídeo e áudio, e renomear em lote com prévia e Desfazer.
+- **Dia a dia:** escolher cor ou copiar texto da tela, mês e próxima reunião no painel, Manter Acordado, presets de pomodoro, um som por timer, e novos widgets e controles da Central de Controle.
 
 ## Princípios
 
