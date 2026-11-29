@@ -6,9 +6,9 @@
 
 Uma central de comando para o seu Mac, pensada para você não precisar abrir seis apps para dar conta de um dia. Escolha um workspace e o Orbit vira aquilo que você está fazendo agora: seus apps e pastas, suas tarefas, seu timer, a saúde do seu Mac.
 
-[![macOS](https://img.shields.io/github/v/release/carvalhobfr/orbit-releases?label=macOS&logo=apple)](https://github.com/carvalhobfr/orbit-releases/releases/latest) [![Windows · Linux · Steam Deck](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20Steam%20Deck-0.9.0%20pr%C3%A9via-orange)](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.0) [![Downloads](https://img.shields.io/github/downloads/carvalhobfr/orbit-releases/total)](https://github.com/carvalhobfr/orbit-releases/releases)
+[![macOS](https://img.shields.io/github/v/release/carvalhobfr/orbit-releases?label=macOS&logo=apple)](https://github.com/carvalhobfr/orbit-releases/releases/latest) [![Windows · Linux · Steam Deck](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20Steam%20Deck-0.9.1%20pr%C3%A9via-orange)](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.1) [![Downloads](https://img.shields.io/github/downloads/carvalhobfr/orbit-releases/total)](https://github.com/carvalhobfr/orbit-releases/releases)
 
-[**Baixe para macOS**](../../releases/latest) · [**Prévia 0.9.0 para Windows, Linux e Steam Deck**](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.0)
+[**Baixe para macOS**](../../releases/latest) · [**Prévia 0.9.1 para Windows, Linux e Steam Deck**](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.1)
 
 [English](README.md) · **Português (BR)**
 
@@ -19,16 +19,17 @@ Uma central de comando para o seu Mac, pensada para você não precisar abrir se
 | Edição | Situação | Download |
 | --- | --- | --- |
 | Orbit 0.9.0 para macOS | Estável, macOS 14 ou posterior | [Última versão Mac](https://github.com/carvalhobfr/orbit-releases/releases/latest) |
-| Orbit Desktop 0.9.0 para Windows | **Prévia** — Windows 10/11 x64 | [Instalador (.exe)](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-windows-x64-setup.exe) · [MSI](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-windows-x64.msi) |
-| Orbit Desktop 0.9.0 para Linux | **Prévia** — x86_64 | [DEB](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-linux-x86_64.deb) · [RPM](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-linux-x86_64.rpm) · [AppImage](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-linux-x86_64.AppImage) · [Flatpak](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-linux-x86_64.flatpak) |
-| Orbit para Steam Deck 0.9.0 | **Prévia** — Flatpak (Modo Desktop e Game Mode) e plugin Decky Loader | [Flatpak](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-linux-x86_64.flatpak) · [Plugin Decky](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/Orbit-Desktop-0.9.0-decky-x86_64.zip) |
+| Orbit Desktop 0.9.1 para Windows | **Prévia** — Windows 10/11 x64 | [Instalador (.exe)](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.1/Orbit-Desktop-0.9.1-windows-x64-setup.exe) · [MSI](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.1/Orbit-Desktop-0.9.1-windows-x64.msi) |
+| Orbit Desktop 0.9.1 para Linux | **Prévia** — x86_64 | [DEB](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.1/Orbit-Desktop-0.9.1-linux-x86_64.deb) · [RPM](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.1/Orbit-Desktop-0.9.1-linux-x86_64.rpm) · [AppImage](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.1/Orbit-Desktop-0.9.1-linux-x86_64.AppImage) · [Flatpak](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.1/Orbit-Desktop-0.9.1-linux-x86_64.flatpak) |
+| Orbit para Steam Deck 0.9.1 | **Prévia** — Flatpak (Modo Desktop e Game Mode) e plugin Decky Loader | [Flatpak](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.1/Orbit-Desktop-0.9.1-linux-x86_64.flatpak) · [Plugin Decky](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.1/Orbit-Desktop-0.9.1-decky-x86_64.zip) |
 
-Windows, Linux e Steam Deck têm a mesma versão do app Mac, mas são **prévias**: menos recursos que o app nativo do Mac, e ainda não testadas num PC Windows ou Steam Deck reais. Passos de instalação, o que está incluído e o que foi verificado estão nas [notas da prévia 0.9.0](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.0). Confira os downloads com [SHA256SUMS](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.0/SHA256SUMS). Nada tem assinatura digital, então o SmartScreen do Windows avisa na primeira execução (Mais informações → Executar assim mesmo). Pacotes Linux ARM64 continuam na [0.2.0](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.2.0).
+Windows, Linux e Steam Deck seguem a versão do app Mac (a 0.9.1 é uma atualização só do desktop), mas são **prévias**: menos recursos que o app nativo do Mac, e ainda não testadas num PC Windows ou Steam Deck reais. Passos de instalação, o que está incluído e o que foi verificado estão nas [notas da prévia 0.9.1](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.1). Confira os downloads com [SHA256SUMS](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.1/SHA256SUMS). Nada tem assinatura digital, então o SmartScreen do Windows avisa na primeira execução (Mais informações → Executar assim mesmo). Pacotes Linux ARM64 continuam na [0.2.0](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.2.0).
 
-## Orbit Desktop 0.9.0 Prévia
+## Orbit Desktop 0.9.1 Prévia
 
 | Recurso | Situação na prévia | Escopo ou limitação |
 | --- | --- | --- |
+| Paleta como lançador | Disponível | Apps, jogos Steam, trocar janela, ferramentas rápidas, energia com confirmação, KDE Connect, Peek e régua |
 | Paleta, calculadora, moedas, tarefas, notas e snippets | Disponível | Snippets colam no app da frente com Enter |
 | Timers, pomodoro, relógios e Manter Acordado | Disponível | Contagem flutuante compartilhada e sons; Manter Acordado pode terminar dormindo |
 | Quadro de favoritos e workspaces | Disponível | Widgets; arraste apps, pastas e links; cartões de pasta mostram o conteúdo |
