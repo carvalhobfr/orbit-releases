@@ -4,11 +4,13 @@
 
 **Um app. Muitas ferramentas. Você decide o foco.**
 
-Uma central de comando para o seu Mac, pensada para você não precisar abrir seis apps para dar conta de um dia. Escolha um workspace e o Orbit vira aquilo que você está fazendo agora: seus apps e pastas, suas tarefas, seu timer, a saúde do seu Mac.
+Uma central de comando para o seu Mac, PC Windows ou Linux, pensada para você não precisar abrir seis apps para dar conta de um dia. Escolha um workspace e o Orbit vira aquilo que você está fazendo agora: seus apps e pastas, suas tarefas, seu timer, a saúde do seu computador.
 
-[![macOS](https://img.shields.io/github/v/release/carvalhobfr/orbit-releases?label=macOS&logo=apple)](https://github.com/carvalhobfr/orbit-releases/releases/latest) [![Windows · Linux · Steam Deck](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20Steam%20Deck-0.9.1%20pr%C3%A9via-orange)](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.1) [![Downloads](https://img.shields.io/github/downloads/carvalhobfr/orbit-releases/total)](https://github.com/carvalhobfr/orbit-releases/releases)
+[![macOS](https://img.shields.io/github/v/release/carvalhobfr/orbit-releases?label=macOS&logo=apple)](https://github.com/carvalhobfr/orbit-releases/releases/latest) [![Windows · Linux · Steam Deck](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20Steam%20Deck-0.9.3%20beta-orange)](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.3) [![Downloads](https://img.shields.io/github/downloads/carvalhobfr/orbit-releases/total)](https://github.com/carvalhobfr/orbit-releases/releases)
 
-[**Baixe para macOS**](../../releases/latest) · [**Prévia 0.9.1 para Windows, Linux e Steam Deck**](https://github.com/carvalhobfr/orbit-releases/releases/tag/desktop-v0.9.1)
+**Baixar:** [**macOS**](https://github.com/carvalhobfr/orbit-releases/releases/download/v0.9.0/Orbit-0.9.0.zip) · [**Windows**](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.3/Orbit-Desktop-0.9.3-windows-x64-setup.exe) · [**Linux .deb**](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.3/Orbit-Desktop-0.9.3-linux-x86_64.deb) · [**Linux .rpm**](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.3/Orbit-Desktop-0.9.3-linux-x86_64.rpm) · [**Linux / Steam Deck AppImage**](https://github.com/carvalhobfr/orbit-releases/releases/download/desktop-v0.9.3/Orbit-Desktop-0.9.3-linux-x86_64.AppImage)
+
+[Todos os downloads e notas](#downloads) · [Site](https://matheuscarvalho.me/orbit)
 
 [English](README.md) · **Português (BR)**
 
